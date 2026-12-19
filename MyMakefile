@@ -1,0 +1,12 @@
+calculator: main.o add.o sub.o
+	gcc main.o add.o sub.o -o calculator
+
+main.o: main.c add.h sub.h
+	gcc -c main.c
+
+add.o: add.c add.h
+	gcc -c add.c
+
+sub.o: sub.c sub.h
+	gcc -c sub.c
+
